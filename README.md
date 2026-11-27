@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @sathiyapriya0827
+- 👋 Hi, I’m @sathiyapriya
 - 👀 I’m interested in Embedded Systems
 - 🌱 I’m currently learning Bachelor of Electrical and Electronics Engineering
 - 📫 How to reach me sathiyapriyaeee8@gmail.com
