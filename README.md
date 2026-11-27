@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @sathiyapriya
 - 👀 I’m interested in Embedded Systems
-- 🌱 I’m currently learning Bachelor of Electrical and Electronics Engineering
+- 🌱 I recently finished my Bachelor of Electrical and Electronics Engineering
 - 📫 How to reach me sathiyapriyaeee8@gmail.com
 - 😄 Pronouns: She/her
 - ⚡ Fun fact: Humerous Person
